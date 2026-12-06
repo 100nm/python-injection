@@ -78,9 +78,7 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-async = [
-    "anyio",
-]
+async = ["anyio"]
 
 [project.urls]
 Documentation = "https://python-injection.remimd.dev"
